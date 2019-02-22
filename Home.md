@@ -1,0 +1,58 @@
+# My Raspberry Pi related projects or keyword list
+
+## Python
+## Pygame
+## Pygame Zero
+### PS3 Gamepad
+### Mu Editor, Jupyter Notebook
+### IDLE
+### Thonny
+## OpenCV
+
+
+### RetroPie
+## GPIO Zero
+### Recipes
+### MPC3004/MCP3008 10-bit A/D Converter, SPI
+### MPC-6050 3-axis gyroscope, 3-axis accelerometer, I2C
+### PCA9685 16-ch 12-bit PWM Controller, I2C
+### SG90(compatible) Micro Servo Moter
+### DC Motor TB6612FNG 2-ch Motor Driver
+### BME280 Environmental Sensor (Temperature Humidity Pressure), SPI
+### Rotary Encoder / with LED
+### CdS Cell Light Sensor
+### 
+## Minecraft
+## USB Webcam fswebcam
+## Scratch 1.4 / 2.0 / 3.0 / Extension
+
+# Ras-Pi Settings
+## USB Boot
+## Swap
+## zRAM
+
+
+## Voice
+### OpenJTalk
+### Julius
+### Google AIY Project: Voice Kit
+
+## Sound / Visual, and Instruments
+## SonicPi
+## OSC - MIDI
+
+
+## raspi2png Screen shot capture and keybind
+
+### Mathematica
+### OMXplayerGUI
+
+### Node-RED
+
+
+#### Not Raspberry Pi related
+##### ESP32
+##### ESP-EYE
+##### MicroPython
+##### Pyboard
+##### Arduino
