@@ -20,7 +20,11 @@ root=ユーザー名（xxxx@gmail.com など)
 mailhub=smtp.gmail.com:587
 AuthUser=ユーザー名（xxxx@gmail.com など)
 AuthPass=パスワ－ド
-UseSTARTTLS=YES
+
+authmethod=login
+usetls=yes
+usestarttls=yes
+fromlineoverride=no
 ```
 
 ## メール送信テスト
