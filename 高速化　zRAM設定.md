@@ -1,3 +1,5 @@
+https://github.com/Naohiro2g/zram_rpi3
+
 このzram.shの中では、4コアそれぞれ用にzram0, zram1, zram2, zram3の4つが作られる。
 READMEの通りにオリジナルのスクリプトだと一つだけ。
 
