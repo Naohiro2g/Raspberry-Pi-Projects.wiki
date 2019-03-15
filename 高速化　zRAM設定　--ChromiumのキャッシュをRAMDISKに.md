@@ -1,3 +1,9 @@
+zRAM設定とChromiumのキャッシュをRAMDISKに置くようにする設定。
+
+SSD起動でなく、従来のマイクロSDカード起動でも有効。
+
+### zRAM設定
+
 https://github.com/Naohiro2g/zram_rpi3
 
 このzram.shの中では、4コアそれぞれ用にzram0, zram1, zram2, zram3の4つが作られる。
@@ -37,7 +43,8 @@ zram onだと、実メモリ上に高速に圧縮してswapされる。
 起動ディスクを別にすることによって、動作環境を持ち運びやすくなる。
 マイクロSDの持ち運びだと、小さすぎてわかりにくい、というだけだが。
 
-ChromiumのキャッシュをRAMDISKに置く、をやってみたが、
+### ChromiumのキャッシュをRAMDISKに置く
+
 これも効果が大きかった。https://www.fabshop.jp/【step-28】chromiumのキャッシュもramdiskへのマウントで快適ブ/
 
 
