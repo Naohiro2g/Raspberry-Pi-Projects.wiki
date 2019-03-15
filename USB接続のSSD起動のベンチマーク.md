@@ -1,7 +1,13 @@
 ## ベンチマーク結果 Raspberry Pi 3B
 芳しくない。。
+
 https://www.fabshop.jp/【-続報-⑤-】raspberry-pi-3-model-bのssd起動は爆速だった！ベンチマ/
-ここでは、3Bのベンチマークが59.9MB/sとなっており、3B+とあまり変わらない速さ。
+
+3+のベンチマーク、59.9MB/s
+
+https://www.fabshop.jp/【-続報-番外編-part2-】なしのraspberry-pi-3でもssdから起動して/
+
+ここでは、3Bのベンチマークが57.2MB/sとなっており、3B+とあまり変わらない速さ。
 USB2.0の理論的最大転送速度60MB/s ( 480Mbps )に近い。
 
 ところが、Zheino M.2 2280 128GBをEluteng USB3.0ケースに入れたものだと。。
