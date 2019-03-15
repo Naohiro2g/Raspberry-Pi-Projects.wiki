@@ -1,4 +1,4 @@
-## ベンチマーク結果
+## ベンチマーク結果 Raspberry Pi 3B
 芳しくない。。
 https://www.fabshop.jp/【-続報-⑤-】raspberry-pi-3-model-bのssd起動は爆速だった！ベンチマ/
 ここでは、3Bのベンチマークが59.9MB/sとなっており、3B+とあまり変わらない速さ。
