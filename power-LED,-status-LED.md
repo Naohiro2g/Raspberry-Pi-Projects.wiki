@@ -1,3 +1,4 @@
+RPi3Bだと問題ないが、RPi3B+では正常にシャットダウンしなくなる。
 
 ### led0 : status LED (green)
 ### led1 : power LED (red)
