@@ -43,12 +43,16 @@ Number  Start   End     Size    Type     File system  Flags
 ```
 sysbench --test=fileio prepare
 ```
-クロックを最大値に固定するユーティリティを起動
-（vcgencmd measure_clock arm でチェック。）
+クロックを最大値に固定する。
+```
+sudo nano /boot/config.txt
+追加
+arm_freq=1400
+force_turbo=1
+```
 
-```
-sudo /etc/init.d/cpufrequtils restart
-```
+vcgencmd measure_clock arm でチェック。
+
 
 ベンチマーク！
 
@@ -81,3 +85,31 @@ Number  Start   End     Size    Type     File system  Flags
 ```
 
 (17.386Mb/sec) もっと遅かった。。うーむ。
+
+### Oricoの透明ケースUSB type-cのとSAMSUNG 850 120GBで試した
+
+ダメですわ。22Mb/sec
+Operations performed:  6000 Read, 4000 Write, 12800 Other = 22800 Total
+Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (22.018Mb/sec)
+ 1409.18 Requests/sec executed
+
+### Yottamaster アタリ！　USB Type-Cではなくて、USB3 type-Bの方。ブルー。
+58.523Mb/secなので、USB2.0の限界に到達。ケーブルはシマシマのショートケーブル。e
+
+Operations performed:  6000 Read, 4000 Write, 12800 Other = 22800 Total
+Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (58.523Mb/sec)
+ 3745.46 Requests/sec executed
+
+Test execution summary:
+    total time:                          2.6699s
+    total number of events:              10000
+    total time taken by event execution: 0.2681
+    per-request statistics:
+         min:                                  0.01ms
+         avg:                                  0.03ms
+         max:                                  0.28ms
+         approx.  95 percentile:               0.04ms
+
+（シマシマケーブルをZheino M.2 2280 128GB + Eluteng USB3.0ケースで試したが、24.259Mb/secで変わらず遅い。）
+（Zheinoで使っていたケーブルをYottamasterで使ってみたら。61.41Mb/sec 速い。ということで、ケーブルは差異なし。）
+（USB3 type-Bの他のケーブルでも試したが、太いショートケーブルも、Yottamaster付属のもオッケー。）
