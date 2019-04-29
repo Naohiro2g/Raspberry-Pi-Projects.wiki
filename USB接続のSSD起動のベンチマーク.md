@@ -93,8 +93,8 @@ Operations performed:  6000 Read, 4000 Write, 12800 Other = 22800 Total
 Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (22.018Mb/sec)
  1409.18 Requests/sec executed
 
-### Yottamaster アタリ！　USB Type-Cではなくて、USB3 type-Bの方。ブルー。
-https://www.amazon.co.jp/dp/B07P17MCQ8/
+### Yottamaster アタリ！　USB Type-Cではなくて、USB3 type-Bの方。ブルー。https://www.amazon.co.jp/dp/B07P17MCQ8/
+
 58.523Mb/secなので、USB2.0の限界に到達。ケーブルはシマシマのショートケーブル。
 
 
