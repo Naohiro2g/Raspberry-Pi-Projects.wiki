@@ -1,3 +1,5 @@
+https://github.com/dhleong/ps4-waker
+
 ```
 $ node -v
 v8.11.1
@@ -57,4 +59,34 @@ added 9 packages from 12 contributors in 20.484s
 
 sudo ps4-wakerで起動。
 
-Second Screen Appを仲介役として接続する。
+PS4側の操作、メニュー／設定／アプリケーション接続　でPINコードをゲット。
+
+```
+$ sudo ps4-waker
+WAKEUP sent to device... 192.168.1.12
+Logging in...
+Go to 'Settings -> Mobile App Connection Settings -> Add Device' on your PS4 to obtain the PIN code.
+Pin code> 00034446
+Logged into device! Future uses should succeed
+```
+
+
+```
+スタンバイから起動。
+sudo ps4-waker
+
+スタンバイさせる。
+sudo ps4-waker standby
+
+キー情報送信（up, down, left, right, enter, back, option, ps だけど、psしか効かないぞ。）
+sudo ps4-waker remote ps
+
+現在の状態をチェック。アプリのtitleidを調べることができる。
+sudo ps4-waker check
+  Netflix: CUSA02988
+  YouTube: CUSA01065
+
+titleidのアプリを起動する。
+sudo ps4-waker start <titleid>
+
+```
