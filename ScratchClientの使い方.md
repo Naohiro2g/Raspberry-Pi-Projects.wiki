@@ -11,14 +11,19 @@ http://heppg.de/ikg/wordpress/?page_id=4
 ~/scratchClient/src/adapter/i2cAdapter.py にPWM_PCA9685クラスがアダプタとして定義されている。
 
 PCA9685を接続、Scratchを起動しておいて、以下のようにScratchClientをスタートさせる。
+```
 python3 src/scratchClient.py -c config/config_PCA9685.xml
+```
 
 使いたいデバイスを集めてconfigファイルを作ると良い。
 こんな感じ。
+```
 python3 src/scratchClient.py -c userconfig/config_project.xml 
+```
 省略してこのように書ける。
+```
 python3 src/scratchClient.py -c project
-
+```
 
 httpサーバーが立ち上がっており、現在のアダプタの状況を確認できる。
 http://localhost:8080/adapters
