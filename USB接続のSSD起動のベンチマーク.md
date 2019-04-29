@@ -94,7 +94,9 @@ Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (22.018Mb/sec)
  1409.18 Requests/sec executed
 
 ### Yottamaster アタリ！　USB Type-Cではなくて、USB3 type-Bの方。ブルー。
-58.523Mb/secなので、USB2.0の限界に到達。ケーブルはシマシマのショートケーブル。e
+https://www.amazon.co.jp/dp/B07P17MCQ8/
+58.523Mb/secなので、USB2.0の限界に到達。ケーブルはシマシマのショートケーブル。
+
 
 Operations performed:  6000 Read, 4000 Write, 12800 Other = 22800 Total
 Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (58.523Mb/sec)
@@ -113,3 +115,7 @@ Test execution summary:
 （シマシマケーブルをZheino M.2 2280 128GB + Eluteng USB3.0ケースで試したが、24.259Mb/secで変わらず遅い。）
 （Zheinoで使っていたケーブルをYottamasterで使ってみたら。61.41Mb/sec 速い。ということで、ケーブルは差異なし。）
 （USB3 type-Bの他のケーブルでも試したが、太いショートケーブルも、Yottamaster付属のもオッケー。）
+
+## Samsung SSD 850	MZ-7LN120B/IT
+
+https://www.itgm.co.jp/product/ssd-850.php#spec
