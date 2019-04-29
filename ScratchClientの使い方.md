@@ -1,0 +1,49 @@
+## ScratchClient
+
+Scratch 1.4 or Scratch 2.0 で、GPIOを使うことができるようにするブリッジシステム。Python 3で書かれている。
+
+http://heppg.de/ikg/wordpress/?page_id=4
+
+## 設定ファイルと使い方 (例えば、PCA-9685 16-ch PWM controller)
+
+~/scratchClient/config/config_PCA9685.xml に設定が書かれている。
+さらに、
+~/scratchClient/src/adapter/i2cAdapter.py にPWM_PCA9685クラスがアダプタとして定義されている。
+
+PCA9685を接続、Scratchを起動しておいて、以下のようにScratchClientをスタートさせる。
+python3 src/scratchClient.py -c config/config_PCA9685.xml
+
+使いたいデバイスを集めてconfigファイルを作ると良い。
+こんな感じ。
+python3 src/scratchClient.py -c userconfig/config_project.xml 
+省略してこのように書ける。
+python3 src/scratchClient.py -c project
+
+
+httpサーバーが立ち上がっており、現在のアダプタの状況を確認できる。
+http://localhost:8080/adapters
+
+
+### Installation
+
+http://heppg.de/ikg/wordpress/?page_id=6
+
+```
+cd ~
+wget -O scratchClient.tar.gz http://heppg.de/download/scratchClient/scratchClient.tar.gz
+tar xzf scratchClient.tar.gz
+chmod +r -R scratchClient/
+sudo apt-get update
+sudo apt-get install python3-pip python3-dev python3-smbus 
+sudo pip3 install tornado mako==1.0.6 spidev pyserial intelhex
+```
+
+```
+python3 src/scratchClient.py -version
+pip3 freeze | grep tornado
+```
+
+```
+sudo pip3 uninstall tornado
+sudo pip3 install tornado==4.5.3
+```
