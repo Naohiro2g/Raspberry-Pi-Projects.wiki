@@ -119,3 +119,7 @@ Test execution summary:
 ## Samsung SSD 850	MZ-7LN120B/IT
 
 https://www.itgm.co.jp/product/ssd-850.php#spec
+
+https://www.dospara.co.jp/5shopping/detail_parts.php?bg=1&br=115&sbr=457&mkr=64&ic=450368&lf=0
+
+2,980円
