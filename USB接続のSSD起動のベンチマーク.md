@@ -116,6 +116,18 @@ Test execution summary:
 （Zheinoで使っていたケーブルをYottamasterで使ってみたら。61.41Mb/sec 速い。ということで、ケーブルは差異なし。）
 （USB3 type-Bの他のケーブルでも試したが、太いショートケーブルも、Yottamaster付属のもオッケー。）
 
+## hdparmによるベンチマーク
+Samsung 850 in Yottamaster
+
+```
+$ lsblk
+$ sudo hdparm -tT /dev/sda2
+
+/dev/sda2:
+ Timing cached reads:   1484 MB in  2.00 seconds = 742.23 MB/sec
+ Timing buffered disk reads: 130 MB in  3.03 seconds =  42.88 MB/sec
+```
+
 ## Samsung SSD 850	MZ-7LN120B/IT
 
 https://www.itgm.co.jp/product/ssd-850.php#spec
