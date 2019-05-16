@@ -39,7 +39,7 @@ httpサーバーが立ち上がっており、現在のアダプタの状況を�
 http://localhost:8080/adapters
 
 
-### Installation
+## Installation
 
 http://heppg.de/ikg/wordpress/?page_id=6
 
@@ -66,3 +66,8 @@ sudo pip3 uninstall tornado
 sudo pip3 install tornado==4.5.3
 
 ```
+
+## desktopファイルを作って、Scratch起動、ScratchClient起動を自動でできるようにする
+
+Scratch2MCPIと同じ要領。Scratchを起動、Remote Sensors Protocolをonにしたテンプレートを開いてから、ScratchClientを起動する。使うconfigファイルごとにdesktopファイルを作ると便利。
+
