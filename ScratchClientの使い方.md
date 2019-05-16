@@ -15,6 +15,16 @@ PCA9685を接続、Scratchを起動しておいて、以下のようにScratchCl
 python3 src/scratchClient.py -c config/config_PCA9685.xml
 ```
 
+note:
+Scratch変数名channel_0による指定とservo_0による指定ができる。
+channel_0の場合は、0-100（小数点以下有り）でPWMのデューティを指定する。
+servo_0の場合、最小パルス幅と最大パルス幅が決め打ちになっており、使うサーボによって設定を変えることができなくなっている。
+
+最小パルス幅と最大パルス幅をmSec単位で、スケールを100％の数値で指定する方式に変更する。
+0.650mS-2.7mSで180などにすると、角度で動かせる。また、サーボの種類が変わってパルス幅の範囲が変わった時や、180°でなく270°のサーボにも対処できる。
+
+## 独自のconfig
+
 使いたいデバイスを集めてconfigファイルを作ると良い。
 こんな感じ。
 ```
@@ -41,14 +51,18 @@ chmod +r -R scratchClient/
 sudo apt-get update
 sudo apt-get install python3-pip python3-dev python3-smbus 
 sudo pip3 install tornado mako==1.0.6 spidev pyserial intelhex
+
 ```
 
 ```
+cd scratchClient 
 python3 src/scratchClient.py -version
 pip3 freeze | grep tornado
+
 ```
 
 ```
 sudo pip3 uninstall tornado
 sudo pip3 install tornado==4.5.3
+
 ```
