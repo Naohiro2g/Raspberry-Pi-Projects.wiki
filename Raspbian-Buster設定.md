@@ -25,8 +25,10 @@ hdmi boostは、HDMI出力レベルを強化する設定。HDMIケーブルが�
 
 
 #### GL Driver設定
-G2 (Fake KMS)が良かったのだが、これを選ぶとディスプレイをつないでいない時、Real-VNC接続時の解像度が1024x768になってしまう。困った。。
-dtoverlay=vc4-fkms-v3d
+G2 (Fake KMS) dtoverlay=vc4-fkms-v3d が良かったのだが、これを選ぶとディスプレイをつないでいない時、Real-VNC接続時の解像度が1024x768になってしまう。困った。。
+回避策：sshターミナルからvirtual desktopを起動する。面倒。
+```vncserver -randr=1920x1080```
+viewerからは、```hostname.local:5901``` でつながる。殺すときは、```vncserver -kill :1```
 
 
  - 温度関係
@@ -34,6 +36,5 @@ dtoverlay=vc4-fkms-v3d
 temp_limit=80
 temp_soft_limit=65
 ```
-
 
 
