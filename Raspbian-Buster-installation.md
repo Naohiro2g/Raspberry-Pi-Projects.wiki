@@ -11,3 +11,6 @@ Balena EtcherでイメージをSSDに焼いて、ラズパイに接続、電源�
 WiFiの国設定、SSID/passphrase設定を行う。
 インストーラー「Welcome to Raspberry Pi」が走るので、任せる。
 再起動。
+
+
+Scratch 1.4 日本語入力できず！　マイクロSDカードでもやってみないと。。
