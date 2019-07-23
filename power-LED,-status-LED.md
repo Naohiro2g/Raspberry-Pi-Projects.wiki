@@ -1,4 +1,12 @@
-RPi3Bだと問題ないが、RPi3B+では正常にシャットダウンしなくなる。
+RPi3Bだと問題ないが、RPi3B+では正常にシャットダウンしなくなる。→ この件、不明。
+
+
+以下の設定で問題ない。
+```
+dtparam=act_led_trigger=timer     # slow blink
+dtparam=pwr_led_trigger=mmc1      # SSD r/w
+```
+
 
 ### led0 : status LED (green)
 ### led1 : power LED (red)
@@ -24,6 +32,5 @@ dtparam=pwr_led_trigger=heartbeat
 # turn off the green LED
 dtparam=act_led_trigger=none
 ```
-
 
 
