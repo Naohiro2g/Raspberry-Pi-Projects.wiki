@@ -1,7 +1,7 @@
 3B, Buster
 
 Low voltage detector with APX803-46SAG (4.63V +/-0.07V) (U4 on RasPi3B)
-3Bまで。3B+からは使ってない。
+3Bまで。3B+からは使ってない。https://www.scivision.dev/raspberry-pi-power-stability/
 なので、3B+のpwr LED設定、デフォルトもdefault-on。
 3Bのpwr LED設定は、input
 
@@ -77,4 +77,3 @@ dtparam=pwr_led_trigger=heartbeat
 # turn off the green LED
 dtparam=act_led_trigger=none
 ```
-
