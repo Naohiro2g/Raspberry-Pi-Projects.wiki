@@ -1,4 +1,10 @@
-3B, Buster
+3B/3B+, Buster
+
+起動中にrandom: crng init done で止まっていて、進まないパターン。
+乱数発生用のエントロピーが不足している。 ？？？
+マウスをつなぐと先にすすめる。無線マウスのドングルでも可。
+3B+/SSD起動/Busterで起きた。結局、act/pwr LEDやHDMI関連の設定は無関係。
+Eluteng SATA I/Fも無関係だったのかも。
 
 Low voltage detector with APX803-46SAG (4.63V +/-0.07V) (U4 on RasPi3B)
 3Bまで。3B+からは使ってない。https://www.scivision.dev/raspberry-pi-power-stability/
