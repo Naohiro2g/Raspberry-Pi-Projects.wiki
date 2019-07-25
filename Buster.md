@@ -28,6 +28,10 @@ https://unix.stackexchange.com/questions/522271/rpi-buildroot-random-crng-init-d
 
 rngツールは、最初から入っているようだが、Busterではうまく行っていないのでは？？
 
+RPI forum
+https://www.raspberrypi.org/forums/viewtopic.php?t=209093
+
+
 ```
 メッセージの確認
 sudo dmesg | less
