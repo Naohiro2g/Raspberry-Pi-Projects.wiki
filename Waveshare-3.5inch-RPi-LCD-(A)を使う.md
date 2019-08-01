@@ -2,10 +2,12 @@
 
 言えることは、SSD起動状態でwaveshareのアーカイブをインストールしちゃダメ。スクリプトにconfig.txtとcmdline.txtを破壊されて起動しなくなる。
 
+GPIOでSPIを使いたい時、/boot/config.txt にdtoverlay=waveshare35a をコメントアウトしないと、'SPI device not found'エラーが出る。
+
 ```
 設定
 /boot/overlays/waveshare35a.dtbo を配置。
-/boot/config.txt にdtoverlay=waveshare35a を追記。
+/boot/config.txt にdtoverlay=waveshare35a を追記。これを生かしたままだと、SPIが使えなくなるので注意！
 
 
 （１）コンソールでfbiを使い、LCDに壁紙画像を表示
