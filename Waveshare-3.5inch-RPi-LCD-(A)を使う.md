@@ -1,5 +1,28 @@
-現状、とりあえず、２画面目として使える。
+現状、とりあえず、２画面目として使える。が、まだよくわかってない。最終的には、アプリからLCD画面を使いたい。
 
+言えることは、SSD起動状態でwaveshareのアーカイブをインストールしちゃダメ。スクリプトにconfig.txtとcmdline.txtを破壊されて起動しなくなる。
+
+```
+設定
+/boot/overlays/waveshare35a.dtbo を配置。
+/boot/config.txt にdtoverlay=waveshare35a を追記。
+
+
+（１）コンソールでfbiを使い、LCDに壁紙画像を表示
+fbi --noverbose --blend 1000 -t 3 -d /dev/fb1 /usr/share/rpd-wallpaper/*
+
+（２）/usr/share/X11/xorg.conf.d/99-fbturbo.confの/dev/fb0を/dev/fb1に変更しておいて起動すれば、
+LCDにデスクトップが立ち上がる。
+
+（３）cmdline.txtにオプションとして `fbcon=map:1` を書いて起動すると、
+コンソールとしてLCDが使用されて起動。デスクトップはHDMIに。
+ctrl-alt-F1を打つと、LCDの方にキーボードが行く。ctrl-alt-F7で復帰。
+
+（４）コンソールから以下のコマンドで切り替え。
+`con2fbmap 1 1`
+`con2fbmap 1 0`
+
+```
 
 ## 試した
 
