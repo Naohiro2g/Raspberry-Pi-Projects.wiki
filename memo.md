@@ -1,3 +1,4 @@
+```
 sudo pip3 install rpi_ws281x
 
 pip3 install pygame
@@ -13,7 +14,7 @@ pip3 freeze | grep
 
 sudo apt-get update; sudo apt-get upgrade- y
 
-
+```
 
 
 ### ジェスチャーセンサーAPDS-9960 I2C
