@@ -7,8 +7,8 @@
 * SSD Boot
   * [OTPを書き換えてUSB起動にする](../OTPを書き換えてUSB起動にする)
   * [USB接続のSSD起動のベンチマーク](../USB接続のSSD起動のベンチマーク)
-  * [高速化　zRAM設定](../高速化　zRAM設定　 ChromiumのキャッシュをRAMDISKに)
-  * [ChromiumのキャッシュをRAMDISKに](../高速化　zRAM設定　 ChromiumのキャッシュをRAMDISKに)
+  * [高速化　zRAM設定](../高速化-zRAM設定-ChromiumのキャッシュをRAMDISKに)
+  * [ChromiumのキャッシュをRAMDISKに](../高速化-zRAM設定-ChromiumのキャッシュをRAMDISKに)
 
 
 
