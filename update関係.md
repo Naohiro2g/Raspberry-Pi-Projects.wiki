@@ -109,8 +109,11 @@ sudo pip3 check
 # matplotlibで日本語フォントなどをインストールするとき
 
 ```
+sudo cp -r natume_anzu /usr/share/fonts/truetype/
+fc-cache -v
 
-matplotlibのフォント追加など
+
+matplotlibでキャッシュクリア
 import matplotlib
 
 matplotlib.font_manager.findSystemFonts()
@@ -118,5 +121,9 @@ matplotlib.font_manager._rebuild()
 
 fm.findSystemFonts()
 fm._rebuild()
+
+
+使用フォント指定
+plt.rcParams["font.family"] = "Natsume"
 
 ```
