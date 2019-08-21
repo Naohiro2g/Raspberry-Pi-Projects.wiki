@@ -1,3 +1,8 @@
+numpyのインポートエラー関係
+sudo apt-get install libatlas-base-dev
+
+
+
 # apt
 
 ```
