@@ -1,3 +1,21 @@
+# pandasについて
+
+```
+pandasは、numpy, matplotlibとセットっぽい。下記いづれか。
+
+* aptの古いバージョンセットで行く。
+  - sudo pip3 uninstall numpy matplotlib 
+  - sudo apt-get install numpy matplotlib pandas
+* pipの最新バージョンセットで行く。
+  - sudo pip3 uninstall numpy
+  - sudo pip3 pandas
+
+いずれでも、下記、numpyインポートエラーが出る場合があるので、
+sudo apt-get install libatlas-base-dev
+
+```
+
+
 # numpyのインポートエラー対応
 
 ```
