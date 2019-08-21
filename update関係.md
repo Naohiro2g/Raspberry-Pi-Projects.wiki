@@ -12,7 +12,9 @@ sudo apt autoclean
 
 ```
 
-aptソースサーバーを国内ミラーサイトに指定 wolframはイギリスなので遅い。
+aptソースサーバーを国内ミラーサイトに指定 
+
+残念ながら、300MB以上あるwolfram-engineはイギリスなので遅い。
 
 ```
 deb http://ftp.jaist.ac.jp/raspbian/ stretch main contrib non-free rpi
