@@ -6,9 +6,20 @@ sudo apt-get update; sudo apt-get upgrade -y
 
 保留のやつまでアップデート
 sudo apt-get update; sudo apt-get dist-upgrade -y
+sudo apt autoremove
+sudo apt autoclean
 
 
 ```
+
+aptソースサーバーを国内ミラーサイトに指定 wolframはイギリスなので遅い。
+
+```
+deb http://ftp.jaist.ac.jp/raspbian/ stretch main contrib non-free rpi
+deb http://ftp.tsukuba.wide.ad.jp/Linux/raspbian/raspbian/ stretch main contrib non-free rpi
+```
+
+
 
 # node-RED
 
