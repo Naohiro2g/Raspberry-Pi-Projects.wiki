@@ -15,7 +15,11 @@
 
 ## リモート（ラズパイ）に公開鍵を転送／登録
 
-```ssh-copy-id pi@hostname001.local```
+```
+ssh-copy-id pi@hostname001.local
+
+後述のエイリアス設定をしている場合は、.localが不要になったりするので注意。
+```
 
 .sshディレクトリ（存在しない場合は作成）とその中にauthorized_keysファイルが作成され、公開鍵id_rsa.pubが中に収容される。
 
