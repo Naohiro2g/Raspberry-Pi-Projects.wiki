@@ -14,7 +14,7 @@ sudo apt autoclean
 
 aptソースサーバーを国内ミラーサイトに指定 
 
-残念ながら、300MB以上あるwolfram-engineはイギリスなので遅い。
+残念ながら、300MB以上あるwolfram-engineはイギリスなので遅い。はずだけど、キャッシュされたのか？とても速くなった。
 
 ```
 sudo nano /etc/apt/sources.list
