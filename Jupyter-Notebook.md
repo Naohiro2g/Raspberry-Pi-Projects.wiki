@@ -38,3 +38,14 @@ Verify password:
 jupyter notebook
 
 ```
+
+
+# Jupyter Labもそろそろ使えるかな
+
+```
+sudo pip3 install jupyterlab
+
+jupyter lab
+
+notebookと併用できる模様
+```
