@@ -1,6 +1,6 @@
 ### index
 
-* [アップデート関係](../update関係)
+* [アップデート関係](../wiki/update関係)
   * apt-get
   * pip
   * npm
