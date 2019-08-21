@@ -5,10 +5,10 @@
   * pip
   * npm
 * SSD Boot
-  * [OTPを書き換えてUSB起動にする](../OTPを書き換えてUSB起動にする)
-  * [USB接続のSSD起動のベンチマーク](../USB接続のSSD起動のベンチマーク)
-  * [高速化　zRAM設定](../高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
-  * [ChromiumのキャッシュをRAMDISKに](../高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
+  * [OTPを書き換えてUSB起動にする](../wiki/OTPを書き換えてUSB起動にする)
+  * [USB接続のSSD起動のベンチマーク](../wiki/USB接続のSSD起動のベンチマーク)
+  * [高速化　zRAM設定](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
+  * [ChromiumのキャッシュをRAMDISKに](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
 
 
 
