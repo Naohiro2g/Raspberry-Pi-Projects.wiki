@@ -1,3 +1,15 @@
+# numpyのインポートエラー対応
+
+```
+sudo apt-get install libatlas-base-dev
+
+pip3でnumpy, matplotlibをインストールしている場合、これでオッケー。
+
+pandasも入れたい時、pip3で入れるとコンパイルで死ぬので、pip3インストール分を抜き、aptの古いセットを入れる。
+sudo pip3 uninstall numpy matplotlib
+sudo apt-get install python3-pandas python3-numpy python3-matplotlib
+```
+
 # install/config
 
 ```
