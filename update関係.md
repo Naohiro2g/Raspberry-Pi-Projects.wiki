@@ -69,7 +69,7 @@ sudo apt-get install python3-pandas
 ```
 pygobjectが更新できない！ コンパイルできないので開発系を入れる。
 sudo apt install libglib2.0-dev libgirepository1.0-dev libcairo2-dev -y 
-
+sudo pip3 install -U pygobject
 
 pip自体をアップデート
 sudo pip3 install -U pip
