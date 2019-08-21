@@ -4,11 +4,19 @@
 sudo apt-get install libatlas-base-dev
 
 pip3でnumpy, matplotlibをインストールしている場合、これでオッケー。
+sudo apt-get install python3-pandas
+pip3インストール分を抜かなくても、numpy 1.17.0, matplotlib 3.0.3, pandas 0.19.2でいける模様。
 
-pandasも入れたい時、pip3で入れるとコンパイルで死ぬので、pip3インストール分を抜き、aptの古いセットを入れる。
-sudo pip3 uninstall numpy matplotlib
-sudo apt-get install python3-pandas python3-numpy python3-matplotlib
+pandasをpip3で入れるとコンパイルで死ぬ。40分かかっても終了しない。
+
+うーむ。aptのmu-editorとnumpy, matplotlibはセットだな。
+mu-editor (1.0.2+dfsg~uflash-1~bpo9)
+python3-numpy (1:1.12.1-3)
+python3-matplotlib (2.0.0+dfsg1-2)
+
+だが、mu-editorのREPLは、numpy 1.17.0, matplotlib 3.0.3でも使えている。。
 ```
+
 
 # install/config
 
