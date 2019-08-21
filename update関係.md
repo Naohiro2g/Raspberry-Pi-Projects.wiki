@@ -13,10 +13,11 @@ sudo apt autoclean
 ```
 
 aptソースサーバーを国内ミラーサイトに指定 
-
 残念ながら、300MB以上あるwolfram-engineはイギリスなので遅い。
 
 ```
+sudo nano /etc/apt/sources.list
+
 deb http://ftp.jaist.ac.jp/raspbian/ stretch main contrib non-free rpi
 deb http://ftp.tsukuba.wide.ad.jp/Linux/raspbian/raspbian/ stretch main contrib non-free rpi
 ```
