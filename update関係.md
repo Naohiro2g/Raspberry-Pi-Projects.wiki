@@ -38,6 +38,12 @@ update-nodejs-and-nodered
 pipモジュールのバージョンチェック
 pip3 show gpiozero
 pip3 freeze | grep gpiozero
+アップデートが存在するパッケージのリスト
+pip3 list -o
+
+依存関係チェック
+pip3 check
+pipdeptree
 
 ```
 
