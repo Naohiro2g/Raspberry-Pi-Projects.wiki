@@ -120,13 +120,11 @@ fc-cache -v
 
 
 matplotlibでキャッシュクリア
-import matplotlib
+import matplotlib.font_manager
 
 matplotlib.font_manager.findSystemFonts()
 matplotlib.font_manager._rebuild()
 
-fm.findSystemFonts()
-fm._rebuild()
 
 
 使用フォント指定
