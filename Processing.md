@@ -8,6 +8,10 @@ cd processing-3.5.3
 ./install.sh
 ```
 
+Raspberry Pi Desktopの場合は、Linux 32bitを選ぶ。
+https://processing.org/download/
+
+
 ## 面白いサンプル
 
 For Raspbian
@@ -28,4 +32,3 @@ rm master.zip
 mv sketches2016-master keijiro-sketches2016
 cp -r keijiro-sketches2016 ~/Documents/Processing/
 ```
-
