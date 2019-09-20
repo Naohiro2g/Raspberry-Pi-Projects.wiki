@@ -9,9 +9,14 @@
   * [USB接続のSSD起動のベンチマーク](../wiki/USB接続のSSD起動のベンチマーク)
   * [高速化　zRAM設定](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
   * [ChromiumのキャッシュをRAMDISKに](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
+* Display
+  * OLED display 128 x 64, 128 x 32 in white or blue
+  * IPS LCD Display 240 x 240 full color
 
-
-
+https://github.com/Naohiro2g/Python_ST7789
+https://github.com/Naohiro2g/luma.oled
+  * 
+  * 
 
 # My Raspberry Pi related projects or keyword list
 
