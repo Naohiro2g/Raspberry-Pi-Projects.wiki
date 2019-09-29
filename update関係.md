@@ -54,9 +54,14 @@ sudo pip3 install rpi_ws281x
 
 sudo apt-get install ffmpeg
 pip3 install ffmpeg matplotlib
+
+
+
+numpy関係
+sudo apt-get install libatlas-base-dev
 ```
 
-# pandasをpipで入れると、コンパイルで死ぬ。aptで。
+# pandasをpipで入れると、コンパイルで死ぬ。aptで。piwheelsに収容されたのでオッケー。
 
 ```
 
