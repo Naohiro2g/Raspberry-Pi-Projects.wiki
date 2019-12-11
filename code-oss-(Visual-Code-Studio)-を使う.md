@@ -1,3 +1,5 @@
+linux版VS Codeが64bitのみに移行したので、最新版が動かなくなった。
+
 ## Install
 
 ```
