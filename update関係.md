@@ -61,7 +61,8 @@ numpy関係
 sudo apt-get install libatlas-base-dev
 ```
 
-# pandasをpipで入れると、コンパイルで死ぬ。aptで。piwheelsに収容されたのでオッケー。
+# pandasをpipで入れると、コンパイルで死ぬ。aptで。
+その後、piwheelsに収容されたのでオッケー。
 
 ```
 
