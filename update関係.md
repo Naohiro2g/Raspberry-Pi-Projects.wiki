@@ -1,3 +1,22 @@
+# Pythonのバージョンの話。
+2019-12-12時点で最新は3.8.0だが、ラズパイはまだ3.5.3のまま。
+pip(PyPI)のモジュールたちも、そろそろ3.6以上対応のものが出てきたので、困る。
+
+例えば、こういうエラーが出る。モジュール間の依存関係は面倒見てくれるのに。。。
+
+```ERROR: Package 'ipython' requires a different Python: 3.5.3 not in '>=3.6'```
+
+発見したPython 3.5.3対応の最終バージョンたち。
+
+```
+sudo pip install ipython==7.9.0
+sudo pip install keyring==19.2.0
+sudo pip install keyrings.alt==3.2.0
+sudo pip3 install Pillow==6.2.0
+sudo pip install prompt-toolkit==2.0.10
+```
+
+
 # apt
 
 ```
