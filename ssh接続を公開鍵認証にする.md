@@ -2,6 +2,7 @@
  - Macからの接続（ローカル）
  - Raspbian Stretchへの接続（リモート）
  - パスワード認証によるローカル〜リモート間SSH接続が出来ている
+ - WindowsでもGit-bashをつかって、あとは同じ手順でオッケー。
 
 さらに、リモートホスト名をhostname001とし、名前解決によりhostname001.localでアクセスできる前提。
 
