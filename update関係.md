@@ -70,6 +70,8 @@ pipdeptree
 
 ```
 sudo pip3 install rpi_ws281x
+sudo apt-get install ncftp  # コマンドラインでftp putできる。ブックマークファイルでパスワードを暗号化管理できる。
+
 
 sudo apt-get install ffmpeg
 pip3 install ffmpeg matplotlib
