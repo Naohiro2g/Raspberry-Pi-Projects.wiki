@@ -52,3 +52,6 @@ jsay2.sh こんにちは！
 cat talk.txt | jsay2.sh
 
 
+
+後で読む
+https://www.webzoit.net/hp/it/internet/homepage/env/iot/raspberry_pi/smart_speaker/oss_alsa_pulseaudio/
