@@ -12,3 +12,8 @@ https://github.com/Naohiro2g/vl53l1x-python
 https://github.com/Naohiro2g/luma.led_matrix/blob/master/doc/install.rst
 
 luma.led_matrix [MAX7219]で動いた。
+
+
+### ラズパイでメニューバーが消えてしまったとき
+
+cp /etc/xdg/lxpanel/LXDE-pi/panels/panel /home/pi/.config/lxpanel/LXDE-pi/panels/panel
