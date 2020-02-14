@@ -7,13 +7,14 @@ https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_
 
 ## BME-280 Temperature/Humidity/Pressure Sensor via shell script with device tree overlay
 Add the line below to /boot/config.sys and reboot.
-dtoverlay=i2c-sensor,bme280,addr=0x76
+
+- dtoverlay=i2c-sensor,bme280,addr=0x76
 
 The command lines to get values:
 
-cat /sys/bus/i2c/devices/1-0076/iio:device0/in_temp_input
-cat /sys/bus/i2c/devices/1-0076/iio:device0/in_humidityrelative_input
-cat /sys/bus/i2c/devices/1-0076/iio:device0/in_pressure_input
+- cat /sys/bus/i2c/devices/1-0076/iio:device0/in_temp_input
+- cat /sys/bus/i2c/devices/1-0076/iio:device0/in_humidityrelative_input
+- cat /sys/bus/i2c/devices/1-0076/iio:device0/in_pressure_input
 
 
 
