@@ -10,8 +10,12 @@
   * [高速化　zRAM設定](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
   * [ChromiumのキャッシュをRAMDISKに](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
 * Display
-  * OLED display 128 x 64, (128 x 32) in white or blue (https://github.com/Naohiro2g/luma.oled)
   * OLED display 128 x 64, 128 x 32 in white or blue (https://github.com/Naohiro2g/Adafruit_Python_SSD1306)
+    * I2Cでの表示
+https://github.com/Naohiro2g/raspioled
+    * BME280応用例
+https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_Example_OLED.py
+  * OLED display 128 x 64, (128 x 32) in white or blue (https://github.com/Naohiro2g/luma.oled)
   * IPS LCD Display 240 x 240 full color (https://github.com/Naohiro2g/Python_ST7789)
 
 
@@ -36,7 +40,14 @@
 ### PCA9685 16-ch 12-bit PWM Controller, I2C
 ### SG90(compatible) Micro Servo Moter
 ### DC Motor TB6612FNG 2-ch Motor Driver
-### BME280 Environmental Sensor (Temperature Humidity Pressure), SPI
+
+### BME280 Environmental Sensor (Temperature Humidity Pressure), i2C / SPI
+I2C接続でOLED Display(I2C, SSD1306, 128 x 64)への表示、matplotlibによるリアルタイムグラフ表示ができている。今後、データロギング／表示機能追加。
+
+https://github.com/Naohiro2g/Adafruit_Python_BME280
+https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_Example_OLED.py
+https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_Example_OLED_matplotlib.py
+
 ### Rotary Encoder / with LED
 ### CdS Cell Light Sensor
 ### 
