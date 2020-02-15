@@ -16,6 +16,10 @@ The command lines to get values:
 - cat /sys/bus/i2c/devices/1-0076/iio:device0/in_humidityrelative_input
 - cat /sys/bus/i2c/devices/1-0076/iio:device0/in_pressure_input
 
+You need to be the 'root' to set values:
+- su
+- echo 4 > /sys/bus/iio/devices/iio:device0/in_pressure_oversamplig_ratio
+
 
 
 ## index
