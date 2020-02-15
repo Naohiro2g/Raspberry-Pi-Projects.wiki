@@ -1,5 +1,13 @@
 ## New
 
+### OLED SSD1306 互換品のI2Cアドレスについて
+
+結構いい加減？ 抵抗によるアドレス選択が0x78 or 0x7Aと書かれているが、実際には、0x78の状態で0x76になっている。
+
+0x78 → 0x3C,  0x7A → 0x3Dと、1ビットシフトになっているものもある模様。
+
+
+
 ### BME280 x OLED SSD1306 x matplotlib in Python
 https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/BME280_matplotlib.png
 https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_Example_OLED_matplotlib.py
