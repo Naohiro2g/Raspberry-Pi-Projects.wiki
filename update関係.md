@@ -31,7 +31,7 @@ sudo apt autoclean
 
 ```
 
-aptソースサーバーを国内ミラーサイトに指定 
+aptソースサーバーを国内ミラーサイトに指定 （一時期、WIDEのサーバーがメンテ中か、使えない時があった。）
 
 残念ながら、300MB以上あるwolfram-engineはイギリスなので遅い。はずだけど、キャッシュされたのか？とても速くなった。
 
@@ -40,6 +40,14 @@ sudo nano /etc/apt/sources.list
 
 deb http://ftp.jaist.ac.jp/raspbian/ stretch main contrib non-free rpi
 deb http://ftp.tsukuba.wide.ad.jp/Linux/raspbian/raspbian/ stretch main contrib non-free rpi
+```
+
+Raspberry Pi OS Debianでも同様に。
+```
+sudo nano /etc/apt/sources.list
+
+deb http://ftp.jaist.ac.jp/raspbian/ debian main contrib non-free rpi
+deb http://ftp.tsukuba.wide.ad.jp/Linux/raspbian/raspbian/ debian main contrib non-free rpi
 ```
 
 
