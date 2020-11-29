@@ -59,6 +59,8 @@ node-REDが怪しい。ので、アップデート。
 update-nodejs-and-nodered
 ```
 
+Debianでは、コマンドが無いと言われる。
+
 # pip
 
 ```
@@ -83,7 +85,6 @@ sudo apt-get install ncftp  # コマンドラインでftp putできる。ブッ�
 
 sudo apt-get install ffmpeg
 pip3 install ffmpeg matplotlib
-
 
 
 numpy関係
