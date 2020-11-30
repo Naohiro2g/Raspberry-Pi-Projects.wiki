@@ -21,6 +21,7 @@ code-oss (1.14.0-1497031796) installed
 
 
 これで行けた。sources.list編集なし。最新バージョン1.42.0がインストールされた。
+Raspi-4B Busterでもインストール成功。動作が軽い。
 
 ```
 sudo wget -qO - https://packagecloud.io/headmelted/codebuilds/gpgkey | sudo apt-key add -;
