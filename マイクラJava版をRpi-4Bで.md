@@ -86,3 +86,16 @@ Hopefully Minecraft should run  :P
 Notes:
 
 If you get 'Exception in thread "main" java.lang.UnsatisfiedLinkError: org.lwjgl.DefaultSysImplementation.getPointerSize()' check you have specified the correct lwjgl2arm32 or lwjgl3arm32 library path for your MC version in JVM arguments.
+
+
+
+
+
+
+注意：
+ラズパイ3での挙動 OpenGLドライバーのあたりの事情が変わっている模様。
+
+OpenGLドライバーの設定をFakeにすると、RealVNCが"Cannot currently show the desktop"となって接続できなくなる。以前は、Fullだとそうなったのだが。
+
+Fullで、RealVNC経由、マイクラが使える。元のMCPI、Java版共に。
+
