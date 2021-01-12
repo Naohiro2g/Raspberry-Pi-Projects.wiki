@@ -41,7 +41,14 @@ Minimal setは、以下のオプションなので、これを明示的に「項
 以下のように行を分けたほうが後で見やすい＆編集しやすいので、オススメ。
 ```
 --disable=all
---enable=F,E, unreachable, duplicate-key, unnecessary-semicolon,
---enable=global-variable-not-assigned, unused-variable, binary-op-exception, 
+--enable=F,E, unreachable, duplicate-key, unnecessary-semicolon
+--enable=global-variable-not-assigned, unused-variable, binary-op-exception
 --enable=bad-format-string, anomalous-backlash-in-string, bad-open-mode
+--extension-pkg-whitelist=pygame, opencv, numpy
+```
+
+以下の設定オススメ。モジュール単位のdocstringを必須にしているとちょっとうざいので、関数、クラスのところだけ生かしておく。
+
+```
+--enable=missing-function-docstring, missing-class-docstring
 ```
