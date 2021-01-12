@@ -1,9 +1,9 @@
-https://code.headmelted.com
+VS Codeのオープンソース版、Code OSSをラズパイで動かすことができる。
 
-https://twitter.com/headmelted
+ - https://code.headmelted.com
+ - https://twitter.com/headmelted
 
-
-この方法で以前は行けたが、何故か失敗。。 1.14がインストールされてしまった。
+カタログには1.14が登録されている。これが、32ビット版の最終版。
 
 ```
 sudo wget -qO - https://packagecloud.io/headmelted/codebuilds/gpgkey | sudo apt-key add -;
@@ -20,7 +20,7 @@ code-oss (1.14.0-1497031796) installed
 ```
 
 
-これで行けた。sources.list編集なし。最新バージョン1.42.0がインストールされた。
+以下の方法で新しいバージョンがインストールできる。
 Raspi-4B Busterでもインストール成功。動作が軽い。
 
 ```
@@ -30,7 +30,4 @@ sudo su
 exit
 
 ```
-
-
-
 
