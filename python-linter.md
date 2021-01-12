@@ -12,9 +12,12 @@ pylint
 
 VS Codeで使う場合の問題点は、pygame、OpenCV, numpyなどのモジュールを使うとき、サブモジュールなどの追跡をしてくれないため（？）エラーが出まくること。ホワイトリストに入れて無視するようにすればよい。
 
-Python › Linting: Pylint Args で、「項目の追加」、--extension-pkg-whitelist=pygame, opencv, numpy
+Python › Linting: Pylint Args で、「項目の追加」で以下の項目を追加する。
 
-VS Codeのデフォルトでは、Minimal setとして以下のチェックのみするようになっている。
+```--extension-pkg-whitelist=pygame, opencv, numpy```
+
+
+VS CodeのPylint設定、デフォルトでは、Minimal setとして以下のチェックのみするようになっている。
 - すべての Error (E) と Fatal (F) メッセージを有効にする。
 - Convention (C) と Refactor (R) メッセージをすべて無効にする。
 - 以下を除くすべての Warning (W) メッセージを無効にする。
