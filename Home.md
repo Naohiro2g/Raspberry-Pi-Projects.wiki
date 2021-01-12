@@ -1,5 +1,36 @@
 ## New
 
+
+# index
+
+* Python初学者向け開発体制の構築
+  * [code-oss(VS Code)を使う](../wiki/code-oss(VS Code) を使う)
+    * [code-OSS(VS Code)をインストール](../wiki/)
+    * [機能拡張を準備](../wiki/)
+    * [Python Linter](../wiki/code-oss(VS Code)のpython linter設定)
+  * [GitHub.comを使う](../wiki/)
+  * [Real-VNCを使う](../wiki/)
+  * [VirtualBoxを使う](../wiki/)
+  * [SSH接続を使う](../wiki/)
+* [アップデート関係](../wiki/update関係)
+  * apt-get
+  * pip
+  * npm
+* SSD Boot
+  * [OTPを書き換えてUSB起動にする](../wiki/OTPを書き換えてUSB起動にする)
+  * [USB接続のSSD起動のベンチマーク](../wiki/USB接続のSSD起動のベンチマーク)
+  * [高速化　zRAM設定](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
+  * [ChromiumのキャッシュをRAMDISKに](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
+* Display
+  * OLED display 128 x 64, 128 x 32 in white or blue (https://github.com/Naohiro2g/Adafruit_Python_SSD1306)
+    * I2Cでの表示
+https://github.com/Naohiro2g/raspioled
+    * BME280応用例
+https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_Example_OLED.py
+  * OLED display 128 x 64, (128 x 32) in white or blue (https://github.com/Naohiro2g/luma.oled)
+  * IPS LCD Display 240 x 240 full color (https://github.com/Naohiro2g/Python_ST7789)
+
+
 ### OLED SSD1306 互換品のI2Cアドレスについて
 
 結構いい加減？ 抵抗によるアドレス選択が0x78 or 0x7Aと書かれているが、実際には、0x78の状態で0x76になっている。
@@ -30,25 +61,6 @@ You need to be the 'root' to set values:
 
 
 
-## index
-
-* [アップデート関係](../wiki/update関係)
-  * apt-get
-  * pip
-  * npm
-* SSD Boot
-  * [OTPを書き換えてUSB起動にする](../wiki/OTPを書き換えてUSB起動にする)
-  * [USB接続のSSD起動のベンチマーク](../wiki/USB接続のSSD起動のベンチマーク)
-  * [高速化　zRAM設定](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
-  * [ChromiumのキャッシュをRAMDISKに](../wiki/高速化%E3%80%80zRAM設定%E3%80%80--ChromiumのキャッシュをRAMDISKに)
-* Display
-  * OLED display 128 x 64, 128 x 32 in white or blue (https://github.com/Naohiro2g/Adafruit_Python_SSD1306)
-    * I2Cでの表示
-https://github.com/Naohiro2g/raspioled
-    * BME280応用例
-https://github.com/Naohiro2g/Adafruit_Python_BME280/blob/master/Adafruit_BME280_Example_OLED.py
-  * OLED display 128 x 64, (128 x 32) in white or blue (https://github.com/Naohiro2g/luma.oled)
-  * IPS LCD Display 240 x 240 full color (https://github.com/Naohiro2g/Python_ST7789)
 
 
 
