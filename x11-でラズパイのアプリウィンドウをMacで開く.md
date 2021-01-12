@@ -46,3 +46,12 @@ pygame 1.9.6
 Hello from the pygame community. https://www.pygame.org/contribute.html
 ```
 ちゃんと動く。
+
+
+ヒントになるか？
+「X Window Systemを使ってリモートサーバでOpenGLなプログラムを走らせる方法」
+https://itakeshi.hatenablog.com/entry/2018/02/03/134644
+
+
+
+Windowsのとき。https://qiita.com/iwax10/items/55b14036011254a7f7a9
