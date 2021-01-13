@@ -7,7 +7,7 @@
   * [code-oss(VS Code)を使う](../wiki/code-oss(VS Code) を使う)
     * [code-OSS(VS Code)をインストール](../wiki/)
     * [機能拡張を準備](../wiki/)
-    * [Python Linter](../wiki/code-oss(VS Code)のpython linter設定)
+    * [Python Linter](../wiki/code oss(VS Code)のpython linter設定)
   * [GitHub.comを使う](../wiki/)
   * [Real-VNCを使う](../wiki/)
   * [VirtualBoxを使う](../wiki/)
