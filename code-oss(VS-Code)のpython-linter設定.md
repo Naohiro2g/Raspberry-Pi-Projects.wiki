@@ -26,11 +26,11 @@ Python › Linting: Flake8 Args 「項目の追加」で以下の項目を追加
 コードのエラーチェックとPEP8に準拠しているかチェック
 細かいコード規則をチェックしてくれるが、細かすぎて、ちょっと使いにくい。
 
-それ以前にVS Codeで使う場合の問題点は、pygame、OpenCV, numpyなどのモジュールを使うとき、サブモジュールなどの追跡をしてくれないため（？）エラーが出まくること。ホワイトリストに入れて無視するようにすればよい。
+それ以前にVS Codeで使う場合の問題点は、pygame、OpenCVなどのモジュールを使うとき、サブモジュールなどの追跡をしてくれないため（？）エラーが出まくること。ホワイトリストに入れて無視するようにすればよい。
 
 Python › Linting: Pylint Args で、「項目の追加」で以下の項目を追加する。
 
-```--extension-pkg-whitelist=pygame, opencv, numpy```
+```--extension-pkg-whitelist=pygame, cv2```
 
 
 VS CodeのPylint設定、デフォルトでは、Minimal setとして以下のチェックのみするようになっている。
@@ -79,6 +79,6 @@ Minimal setは、以下のオプションなので、これを明示的に「項
 --enable=F,E, unreachable, duplicate-key, unnecessary-semicolon
 --enable=global-variable-not-assigned, unused-variable, binary-op-exception
 --enable=bad-format-string, anomalous-backlash-in-string, bad-open-mode
---extension-pkg-whitelist=pygame, opencv, numpy
 --enable=missing-function-docstring, missing-class-docstring
+--extension-pkg-whitelist=pygame, cv2
 ```
