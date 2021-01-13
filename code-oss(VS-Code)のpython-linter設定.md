@@ -6,12 +6,23 @@ https://pep8-ja.readthedocs.io/ja/latest/
 原文
 https://pep8.readthedocs.io/en/release-1.7.x/
 
+# flake8
+
 flake8(pyflakes, pycodestyle, mccabeのパッケージ)
  - PyFlakes（pyflakes : コードのエラーチェック）
  - pycodestyle（pycodestyle : PEP8に準拠しているかチェック）
  - Ned Batchelder’s McCabe script（mccabe : 循環的複雑度のチェック）
 
-pylint
+
+## VS Codeの「設定」
+Python › Linting: Flake8 Args 「項目の追加」で以下の項目を追加する。
+
+```--max-line-length=100```
+
+
+
+# pylint
+
 コードのエラーチェックとPEP8に準拠しているかチェック
 細かいコード規則をチェックしてくれるが、細かすぎて、ちょっと使いにくい。
 
@@ -55,5 +66,19 @@ Minimal setは、以下のオプションなので、これを明示的に「項
 以下の設定オススメ。モジュール単位のdocstringを必須にしているとちょっとうざいので、関数、クラスのところだけ生かしておく。
 
 ```
+--enable=missing-function-docstring, missing-class-docstring
+```
+
+
+# 結局の所、 Pylint用の  VS Codeの「設定」
+
+## Python › Linting: Pylint Args で、「項目の追加」により以下の項目を追加する。
+
+```
+--disable=all
+--enable=F,E, unreachable, duplicate-key, unnecessary-semicolon
+--enable=global-variable-not-assigned, unused-variable, binary-op-exception
+--enable=bad-format-string, anomalous-backlash-in-string, bad-open-mode
+--extension-pkg-whitelist=pygame, opencv, numpy
 --enable=missing-function-docstring, missing-class-docstring
 ```
