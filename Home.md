@@ -4,7 +4,7 @@
 # index
 
 * Python初学者向け開発体制の構築
-  * [code-oss(VS Code)を使う](../wiki/code-oss(VS Code) を使う)
+  * [code-oss(VS Code)を使う](../wiki/code-oss(VS Code) を使う/)
     * [code-OSS(VS Code)をインストール](../wiki/)
     * [機能拡張を準備](../wiki/)
     * [Python Linter](../wiki/code-oss(VS-Code)のpython-linter設定/)
