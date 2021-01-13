@@ -1,16 +1,21 @@
-Pythonのlinter、文法チェッカー、コードスタイルチェッカーは、pylint, flake8、blackなど何種類か存在する。
+Pythonのチェッカーは、pylint, flake8、blackなど何種類か存在する。
+チェック対象は、言語仕様的ないわゆる文法と、コーディングのお作法、コーディングスタイルガイドに分かれる。
 
+コーディングスタイルガイドは、開発コミュニティで管理されているPEP8という文書で管理されている。
+https://pep8-ja.readthedocs.io/ja/latest/
+原文
+https://pep8.readthedocs.io/en/release-1.7.x/
 
-flake8(pyflakes, pycodestyle, mccabe)
+flake8(pyflakes, pycodestyle, mccabeのパッケージ)
  - PyFlakes（pyflakes : コードのエラーチェック）
  - pycodestyle（pycodestyle : PEP8に準拠しているかチェック）
  - Ned Batchelder’s McCabe script（mccabe : 循環的複雑度のチェック）
 
 pylint
 コードのエラーチェックとPEP8に準拠しているかチェック
-細かいコード規則をチェックしてくれるが、厳しいのと的外れ？なことが多いため、ちょっと使いにくい。
+細かいコード規則をチェックしてくれるが、細かすぎて、ちょっと使いにくい。
 
-VS Codeで使う場合の問題点は、pygame、OpenCV, numpyなどのモジュールを使うとき、サブモジュールなどの追跡をしてくれないため（？）エラーが出まくること。ホワイトリストに入れて無視するようにすればよい。
+それ以前にVS Codeで使う場合の問題点は、pygame、OpenCV, numpyなどのモジュールを使うとき、サブモジュールなどの追跡をしてくれないため（？）エラーが出まくること。ホワイトリストに入れて無視するようにすればよい。
 
 Python › Linting: Pylint Args で、「項目の追加」で以下の項目を追加する。
 
