@@ -4,10 +4,10 @@
 # index
 
 * Python初学者向け開発体制の構築
-  * [VS Codeを使う](../wiki/code-oss-(VS-Code)-を使う)
-    * [VS Codeをインストール](../wiki/(VS-Code)をインストール)
+  * [VS Codeを使う](../wiki/VS-Codeを使う)
+    * [VS Codeをインストール](../wiki/VS-Codeをインストール)
     * [機能拡張を準備](../wiki/)
-    * [Python Linter](../wiki/(VS-Code)のpython-linter設定/)
+    * [Python Linter](../wiki/VS-Codeのpython-linter設定/)
   * [GitHub.comを使う](../wiki/)
   * [Real-VNCを使う](../wiki/)
   * [VirtualBoxを使う](../wiki/)
