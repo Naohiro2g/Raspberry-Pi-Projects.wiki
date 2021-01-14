@@ -1,3 +1,18 @@
+# 公式版、復活
+
+2020年10月12日、VS Codeのラズパイ用ビルド（ARM32ビット版）が復活。
+https://twitter.com/code/status/1315371339012739072?lang=en
+
+https://code.visualstudio.com/#alt-downloads
+.debのARM版をダウンロード、ダブルクリックでインストールできる。
+
+# headmelted版は、2021年1月に終了
+
+https://github.com/headmelted/codebuilds/commit/affb4a97411474c94d37e514aba3a9b9e5f27ad3#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5
+
+
+========================================================================
+
 VS Codeのオープンソース版、Code OSSをラズパイで動かすことができる。
 
  - https://code.headmelted.com
