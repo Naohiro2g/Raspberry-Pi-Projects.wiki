@@ -1,3 +1,36 @@
+## ベンチマーク結果 Raspberry Pi 4B 追記
+
+Argon One v2 m.2にシリコンパワー120GB SATA SSD
+
+Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (33.601Mb/sec)
+ 2150.49 Requests/sec executed
+
+Yottamaster + Samsung SSD 850（58.523Mb/sec）に負けてます。
+Samsungは、キャッシュが効いているのかな。
+
+
+hdparm readがめちゃ速い？？ ラズパイ3BのYottamaster + Samsungよりも。
+
+```
+$ lsblk
+$ sudo hdparm -tT /dev/sda2
+
+/dev/sda2:
+ Timing cached reads:   1602 MB in  2.00 seconds = 800.76 MB/sec
+ Timing buffered disk reads: 786 MB in  3.00 seconds = 261.95 MB/sec```
+```
+
+Yottamaster + Samsungをラズパイ4Bで再測定。やはり、こちらのほうが速い。けど、それほどでも。
+
+```
+/dev/sdb2:
+ Timing cached reads:   1680 MB in  2.00 seconds = 840.18 MB/sec
+ Timing buffered disk reads: 882 MB in  3.00 seconds = 293.76 MB/sec
+```
+
+
+
+
 ## ベンチマーク結果 Raspberry Pi 3B
 芳しくない。。
 
