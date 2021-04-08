@@ -5,11 +5,11 @@ Argon One v2 m.2にシリコンパワー120GB SATA SSD
 Read 93.75Mb  Written 62.5Mb  Total transferred 156.25Mb  (33.601Mb/sec)
  2150.49 Requests/sec executed
 
-Yottamaster + Samsung SSD 850（58.523Mb/sec）に負けてます。
-Samsungは、キャッシュが効いているのかな。
+ラズパイ3BのYottamaster + Samsung SSD 850（58.523Mb/sec）に負けてます。
+Samsungは、キャッシュが効いているのかな。シリコンパワーは安物なので、DRAMキャッシュ非搭載だなー。
 
 
-hdparm readがめちゃ速い？？ ラズパイ3BのYottamaster + Samsungよりも。
+hdparm readは、速い？？ ラズパイ3BのYottamaster + Samsungよりも。
 
 ```
 $ lsblk
