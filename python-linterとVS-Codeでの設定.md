@@ -44,14 +44,14 @@ VS CodeのPylint設定、デフォルトでは、Minimal setとして以下の�
   - 未使用変数 (W0612)。未使用の変数 %r
   - binary-op-exception (W0711)。キャッチする例外はバイナリ"%s"操作の結果です。
   - bad-format-string (W1302)。無効なフォーマット文字列です。
-  - anomalous-backlash-in-string (W1401)。文字列中の異常なバックスラッシュ
+  - anomalous-backslash-in-string (W1401)。文字列中の異常なバックスラッシュ　**backslashをbacklashとpylint側でのスペルミス、現在は修正済み**
   - bad-open-mode (W1501)。"%s" は有効なオープンモードではありません。
 
 このおかげでエラーが抑えられているが、ホワイトリスト設定を行うと、上記Minimal Setオプションが**暗黙のうちに**（GUI上でチェックが外れないままで）無効となり、再びエラーの嵐に戻る。
 
 Minimal setは、以下のオプションなので、これを明示的に「項目の追加」すればよい。
 ```
---disable=all --enable=F,E, unreachable, duplicate-key, unnecessary-semicolon, global-variable-not-assigned, unused-variable, binary-op-exception, bad-format-string, anomalous-backlash-in-string, bad-open-mode
+--disable=all --enable=F,E, unreachable, duplicate-key, unnecessary-semicolon, global-variable-not-assigned, unused-variable, binary-op-exception, bad-format-string, anomalous-backslash-in-string, bad-open-mode
 ```
 
 以下のように行を分けたほうが後で見やすい＆編集しやすいので、オススメ。
@@ -59,7 +59,7 @@ Minimal setは、以下のオプションなので、これを明示的に「項
 --disable=all
 --enable=F,E, unreachable, duplicate-key, unnecessary-semicolon
 --enable=global-variable-not-assigned, unused-variable, binary-op-exception
---enable=bad-format-string, anomalous-backlash-in-string, bad-open-mode
+--enable=bad-format-string, anomalous-backslash-in-string, bad-open-mode
 --extension-pkg-whitelist=pygame, opencv, numpy
 ```
 
@@ -78,7 +78,11 @@ Minimal setは、以下のオプションなので、これを明示的に「項
 --disable=all
 --enable=F,E, unreachable, duplicate-key, unnecessary-semicolon
 --enable=global-variable-not-assigned, unused-variable, binary-op-exception
---enable=bad-format-string, anomalous-backlash-in-string, bad-open-mode
+--enable=bad-format-string, anomalous-backslash-in-string, bad-open-mode
 --enable=missing-function-docstring, missing-class-docstring
 --extension-pkg-whitelist=pygame, cv2
 ```
+
+
+anomalous-backlash-in-string は、スペルミス。pylintで修正されたため、設定も変えないとエラーになる。
+anomalous-backslash-in-string
